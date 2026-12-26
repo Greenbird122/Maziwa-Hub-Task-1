@@ -95,7 +95,6 @@ BIT3120-projects/
 ```
 
 
-```
 
 ## 9. Quick command summary
 
